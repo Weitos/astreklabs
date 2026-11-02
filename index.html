@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astrek Labs — Лаборатория будущего</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Навигационная панель -->
+    <nav class="navbar">
+        <div class="logo">Astrek <span>Labs</span></div>
+        
+        <!-- Кнопка бургер-меню для мобильных -->
+        <button class="menu-toggle" id="mobile-menu-btn" aria-label="Открыть меню">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <ul class="nav-links" id="nav-menu">
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#projects">Проекты</a></li>
+            <li><a href="#team">Команда</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <!-- Главный экран (Hero Section) -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Инновации на стыке геометрии, физики и виртуальных миров</h1>
+            <p>Мы создаем программные продукты будущего: от иммерсивных VR-миров до высокотехнологичных инженерных CAD-систем.</p>
+            <a href="#projects" class="btn">Смотреть проекты</a>
+        </div>
+    </header>
+
+    <!-- Секция Проектов -->
+    <section id="projects" class="projects-section">
+        <h2 class="section-title">Наши проекты</h2>
+        <div class="projects-grid">
+            
+            <!-- Проект 1 -->
+            <div class="project-card" data-tilt>
+                <div class="project-icon">🌌</div>
+                <h3>Xenophobia</h3>
+                <p>Иммерсивный VR-симулятор выживания. Игроки начинают свой путь на орбитальной космической станции, эволюционируют в инопланетные формы жизни и отправляются на неизведанную родную планету, чтобы бороться за выживание вместе со своими сородичами.</p>
+            </div>
+
+            <!-- Проект 2 -->
+            <div class="project-card" data-tilt>
+                <div class="project-icon">🧩</div>
+                <h3>LogoOut</h3>
+                <p>Революционное логопедическое приложение, разработанное специально для детей с РАС (расстройства аутистического спектра) и ОНР (общее недоразвитие речи). Система эффективно обучает коммуникации и речи, используя строгие алгоритмические цепочки и геометрические паттерны.</p>
+            </div>
+
+            <!-- Проект 3 -->
+            <div class="project-card" data-tilt>
+                <div class="project-icon">⚡</div>
+                <h3>MagniX / uCAD</h3>
+                <p>Прогрессивное инженерное веб-приложение на базе технологии WebGPU. Программа предназначена для точного черчения, моделирования и проектирования сложнейших физических устройств, генерирующих и управляющих электромагнитными полями.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Секция Команды -->
+    <section id="team" class="team-section">
+        <h2 class="section-title">Команда</h2>
+        <div class="team-grid">
+            
+            <!-- Сотрудник 1 -->
+            <div class="team-card">
+                <div class="avatar-placeholder">ИЮ</div>
+                <h3>Иван Юкин</h3>
+                <p class="role">Tech Lead / Техлид</p>
+            </div>
+
+            <!-- Сотрудник 2 -->
+            <div class="team-card">
+                <div class="avatar-placeholder">МР</div>
+                <h3>Алексей Марков</h3>
+                <p class="role">Lead Marketer / Маркетолог</p>
+            </div>
+
+            <!-- Сотрудник 3 -->
+            <div class="team-card">
+                <div class="avatar-placeholder">3D</div>
+                <h3>Дмитрий Морозов</h3>
+                <p class="role">3D Modeler / 3D-моделлер</p>
+            </div>
+
+            <!-- Сотрудник 4 -->
+            <div class="team-card">
+                <div class="avatar-placeholder">Dev</div>
+                <h3>Никита Петров</h3>
+                <p class="role">Software Engineer / Программист</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Подвал (Footer) -->
+    <footer id="contacts" class="footer">
+        <p>&copy; 2026 Astrek Labs. Все права защищены.</p>
+        <p>Свяжитесь с нами: <a href="mailto:weitos007@gmail.com">weitos007@gmail.com</a></p>
+    </footer>
+
+    <script src="logic.js"></script>
+</body>
+</html>
