@@ -4,16 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Astrek Labs — Лаборатория будущего</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Astrek Labs — DeepTech-студия на стыке нейроразнообразия и пространственных вычислений: LogoOut, XenoShift и MagniX / uCAD.">
+    <meta property="og:title" content="Astrek Labs — Лаборатория будущего">
+    <meta property="og:description" content="Инновации на стыке геометрии, физики и виртуальных миров.">
+    <meta property="og:image" content="assets/img/xenoshift/studio-01.webp">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <link rel="stylesheet" href="src/style.css">
 </head>
 <body>
 
     <!-- Навигационная панель -->
-    <nav class="navbar">
-        <div class="logo">Astrek <span>Labs</span></div>
-        
-        <!-- Кнопка бургер-меню для мобильных -->
-        <button class="menu-toggle" id="mobile-menu-btn" aria-label="Открыть меню">
+    <nav class="navbar" aria-label="Основная навигация">
+        <a href="#top" class="logo">Astrek <span>Labs</span></a>
+
+        <button class="menu-toggle" id="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-menu">
             <span class="bar"></span>
             <span class="bar"></span>
             <span class="bar"></span>
@@ -22,91 +26,255 @@
         <ul class="nav-links" id="nav-menu">
             <li><a href="#about">О нас</a></li>
             <li><a href="#projects">Проекты</a></li>
-            <li><a href="#team">Команда</a></li>
-            <li><a href="#contacts">Контакты</a></li>
+            <li><a href="#founder">Основатель</a></li>
+            <li><a href="#market">Рынок</a></li>
+            <li><a href="#cooperation">Сотрудничество</a></li>
+            <li><a href="#contacts" class="nav-cta">Контакты</a></li>
         </ul>
     </nav>
 
-    <!-- Главный экран (Hero Section) -->
-    <header class="hero">
+    <!-- Главный экран -->
+    <header class="hero" id="top">
         <div class="hero-content">
+            <span class="eyebrow">DeepTech · Нейроразнообразие · Spatial Computing</span>
             <h1>Инновации на стыке геометрии, физики и виртуальных миров</h1>
-            <p>Мы создаем программные продукты будущего: от иммерсивных VR-миров до высокотехнологичных инженерных CAD-систем.</p>
-            <a href="#projects" class="btn">Смотреть проекты</a>
+            <p>Мы создаём программные продукты будущего: от иммерсивных VR-миров и логопедических тренажёров для детей с РАС до высокотехнологичных инженерных CAD-систем.</p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn">Смотреть проекты</a>
+                <a href="public/pitch_deck.html" class="btn btn-ghost">Презентация</a>
+            </div>
+            <dl class="stats">
+                <div><dt>3</dt><dd>проекта в работе</dd></div>
+                <div><dt>2</dt><dd>направления: EdTech и VR</dd></div>
+                <div><dt>WebGPU</dt><dd>инженерное ядро</dd></div>
+                <div><dt>10</dt><dd>слайдов питч-дека</dd></div>
+            </dl>
         </div>
     </header>
 
-    <!-- Секция Проектов -->
-    <section id="projects" class="projects-section">
-        <h2 class="section-title">Наши проекты</h2>
-        <div class="projects-grid">
-            
-            <!-- Проект 1 -->
-            <div class="project-card" data-tilt>
-                <div class="project-icon">🌌</div>
-                <h3>Xenophobia</h3>
-                <p>Иммерсивный VR-симулятор выживания. Игроки начинают свой путь на орбитальной космической станции, эволюционируют в инопланетные формы жизни и отправляются на неизведанную родную планету, чтобы бороться за выживание вместе со своими сородичами.</p>
+    <!-- О нас -->
+    <section id="about" class="section">
+        <h2 class="section-title reveal">О нас</h2>
+        <p class="section-lead reveal">Astrek Labs — студия, в которой нейроразнообразие считается инженерным преимуществом. Мы переводим абстрактный код, фонетику и 3D-физику в наглядные детерминированные модели.</p>
+        <div class="grid-3">
+            <div class="card reveal">
+                <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg></div>
+                <h3>Визуальное мышление</h3>
+                <p>Сначала строим пространственную модель системы и только потом пишем рабочую логику.</p>
             </div>
-
-            <!-- Проект 2 -->
-            <div class="project-card" data-tilt>
-                <div class="project-icon">🧩</div>
-                <h3>LogoOut</h3>
-                <p>Революционное логопедическое приложение, разработанное специально для детей с РАС (расстройства аутистического спектра) и ОНР (общее недоразвитие речи). Система эффективно обучает коммуникации и речи, используя строгие алгоритмические цепочки и геометрические паттерны.</p>
+            <div class="card reveal">
+                <div class="icon-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+                <h3>Строгая алгоритмика</h3>
+                <p>Чёткие цепочки и геометрические паттерны вместо неоднозначных социальных сигналов.</p>
             </div>
-
-            <!-- Проект 3 -->
-            <div class="project-card" data-tilt>
-                <div class="project-icon">⚡</div>
-                <h3>MagniX / uCAD</h3>
-                <p>Прогрессивное инженерное веб-приложение на базе технологии WebGPU. Программа предназначена для точного черчения, моделирования и проектирования сложнейших физических устройств, генерирующих и управляющих электромагнитными полями.</p>
+            <div class="card reveal">
+                <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z"/></svg></div>
+                <h3>Польза для людей</h3>
+                <p>Решаем незаметные «пробелы» рынка: речь, коммуникация и безопасное социальное взаимодействие.</p>
             </div>
-
         </div>
     </section>
 
-    <!-- Секция Команды -->
-    <section id="team" class="team-section">
-        <h2 class="section-title">Команда</h2>
-        <div class="team-grid">
-            
-            <!-- Сотрудник 1 -->
-            <div class="team-card">
-                <div class="avatar-placeholder">ИЮ</div>
-                <h3>Иван Юкин</h3>
-                <p class="role">Tech Lead / Техлид</p>
-            </div>
+    <!-- Проекты -->
+    <section id="projects" class="section section-alt">
+        <div class="inner">
+            <h2 class="section-title reveal">Наши проекты</h2>
+            <p class="section-lead reveal">Три продукта на разных стадиях зрелости: от рабочего прототипа в Roblox Studio до исследовательского инженерного ядра.</p>
 
-            <!-- Сотрудник 2 -->
-            <div class="team-card">
-                <div class="avatar-placeholder">МР</div>
-                <h3>Алексей Марков</h3>
-                <p class="role">Lead Marketer / Маркетолог</p>
-            </div>
+            <!-- XenoShift -->
+            <article class="project reveal" id="xenoshift">
+                <div>
+                    <span class="tag">Spatial VR · Roblox Studio MVP</span>
+                    <h3>XenoShift</h3>
+                    <p>Иммерсивный VR-симулятор выживания. Игроки начинают путь на орбитальной станции, эволюционируют в инопланетные формы жизни и отправляются на неизведанную родную планету, чтобы бороться за выживание вместе со своими сородичами.</p>
+                    <ul class="checklist">
+                        <li>Путь разработки: MVP в Roblox Studio → нативный Spatial VR</li>
+                        <li>Механики: морфология пришельцев и меняющиеся правила физики</li>
+                        <li>Кооперативное выживание на невербальной логике</li>
+                    </ul>
+                </div>
+                <figure class="project-media">
+                    <div class="media-frame"><img src="assets/img/xenoshift/studio-01.webp" width="1600" height="902" loading="lazy" alt="Скриншот сцены XenoShift в редакторе Roblox Studio"></div>
+                    <figcaption>Редактор Roblox Studio: орбитальная станция</figcaption>
+                </figure>
+            </article>
 
-            <!-- Сотрудник 3 -->
-            <div class="team-card">
-                <div class="avatar-placeholder">3D</div>
-                <h3>Дмитрий Морозов</h3>
-                <p class="role">3D Modeler / 3D-моделлер</p>
-            </div>
+            <!-- LogoOut -->
+            <article class="project reverse reveal" id="logoout">
+                <div>
+                    <span class="tag">EdTech · Речь и коммуникация</span>
+                    <h3>LogoOut</h3>
+                    <p>Революционное логопедическое приложение, разработанное специально для детей с РАС (расстройства аутистического спектра) и ОНР (общее недоразвитие речи). Система обучает коммуникации и речи с помощью строгих алгоритмических цепочек и геометрических паттернов.</p>
+                    <ul class="checklist">
+                        <li>Для кого: дети с РАС и ОНР, родители, логопедические центры</li>
+                        <li>Проблема: эмоциональные и социальные сигналы вызывают сенсорную перегрузку</li>
+                        <li>Решение: геометрия артикуляции вместо мимики</li>
+                    </ul>
+                </div>
+                <figure class="project-media">
+                    <div class="logo-plate"><img src="assets/img/logoout/logo-stacked.webp" width="571" height="470" loading="lazy" alt="Логотип LogoOut"></div>
+                    <figcaption>Фирменный знак LogoOut</figcaption>
+                </figure>
+            </article>
 
-            <!-- Сотрудник 4 -->
-            <div class="team-card">
-                <div class="avatar-placeholder">Dev</div>
-                <h3>Никита Петров</h3>
-                <p class="role">Software Engineer / Программист</p>
-            </div>
-
+            <!-- MagniX -->
+            <article class="project reveal" id="magnix">
+                <div>
+                    <span class="tag">DeepTech · WebGPU</span>
+                    <h3>MagniX / uCAD</h3>
+                    <p>Прогрессивное инженерное веб-приложение на базе технологии WebGPU. Программа предназначена для точного черчения, моделирования и проектирования сложнейших физических устройств, генерирующих и управляющих электромагнитными полями.</p>
+                    <ul class="checklist">
+                        <li>Работает в браузере, без установки</li>
+                        <li>Мультифизическая симуляция на GPU</li>
+                        <li>Исследовательское направление: электромагнитные поля и эффект Казимира</li>
+                    </ul>
+                </div>
+                <figure class="project-media">
+                    <div class="media-frame"><img src="assets/img/illustrations/magnix-field.svg" width="640" height="360" loading="lazy" alt="Схема силовых линий электромагнитного поля между двумя полюсами"></div>
+                    <figcaption>Схема силовых линий поля (иллюстрация)</figcaption>
+                </figure>
+            </article>
         </div>
     </section>
 
-    <!-- Подвал (Footer) -->
-    <footer id="contacts" class="footer">
-        <p>&copy; 2026 Astrek Labs. Все права защищены.</p>
-        <p>Свяжитесь с нами: <a href="mailto:weitos007@gmail.com">weitos007@gmail.com</a></p>
+    <!-- Основатель -->
+    <section id="founder" class="section">
+        <h2 class="section-title reveal">Основатель</h2>
+        <div class="founder reveal">
+            <div class="founder-photo">
+                <img src="assets/img/founder/teen.webp" width="738" height="900" loading="lazy" alt="Портрет основателя Astrek Labs Ивана Юкина">
+            </div>
+            <div>
+                <h3 class="founder-name">Иван Юкин</h3>
+                <p class="founder-role">Solo Founder &amp; Tech Lead, Astrek Labs</p>
+                <p>Разрабатываю продукты на стыке пространственного мышления, физики и неврологического разнообразия: от логопедических тренажёров до браузерных инженерных систем.</p>
+                <blockquote>Нейроразнообразие — не ограничение, а инженерное преимущество.</blockquote>
+                <div class="founder-facts">
+                    <div class="card">
+                        <h3>Сильная сторона</h3>
+                        <p>Пространственная и визуальная архитектура систем.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Миссия</h3>
+                        <p>Инженерные решения для невидимых пробелов рынка.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Подход</h3>
+                        <p>Визуальная модель сначала, рабочая логика потом.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Рынок -->
+    <section id="market" class="section section-alt">
+        <div class="inner">
+            <h2 class="section-title reveal">Рынок и возможности</h2>
+            <p class="section-lead reveal">Оценка ёмкости рынков по методике TAM / SAM / SOM для двух продуктовых линеек.</p>
+            <div class="market-grid">
+                <figure class="reveal">
+                    <img src="assets/img/charts/tam-logoout.svg" width="640" height="400" loading="lazy" alt="Диаграмма TAM, SAM, SOM для LogoOut: 320 млрд, 85 млн и 2,5 млн долларов">
+                    <figcaption>LogoOut (EdTech): B2B — клиники и центры, B2C — подписки родителей</figcaption>
+                </figure>
+                <figure class="reveal">
+                    <img src="assets/img/charts/tam-xenoshift.svg" width="640" height="400" loading="lazy" alt="Диаграмма TAM, SAM, SOM для XenoShift: 220 млрд, 12 млрд и 60 млн долларов">
+                    <figcaption>XenoShift (VR и UGC): геймпассы Roblox → премиальный VR-релиз</figcaption>
+                </figure>
+            </div>
+            <div class="diagram-grid">
+                <figure class="diagram reveal">
+                    <img src="assets/img/charts/logoout-method.svg" width="640" height="400" loading="lazy" alt="Схема метода LogoOut: от ребёнка к геометрии артикуляции и речи">
+                    <figcaption>Метод LogoOut</figcaption>
+                </figure>
+                <figure class="diagram reveal">
+                    <img src="assets/img/charts/xenoshift-pipeline.svg" width="640" height="400" loading="lazy" alt="Схема пути XenoShift: Roblox Studio MVP, геймпассы, нативный Spatial VR">
+                    <figcaption>Путь XenoShift: от MVP к VR</figcaption>
+                </figure>
+                <figure class="diagram reveal">
+                    <img src="assets/img/charts/rnd-vision.svg" width="640" height="400" loading="lazy" alt="Схема долгосрочного R&amp;D: WebGPU-движок, моделирование полей, квантовый горизонт">
+                    <figcaption>Долгосрочное R&amp;D (исследовательское направление)</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея и бренд -->
+    <section id="gallery" class="section">
+        <h2 class="section-title reveal">Разработка и бренд</h2>
+        <p class="section-lead reveal">Рабочие кадры из Roblox Studio и фирменные знаки LogoOut.</p>
+        <div class="gallery">
+            <figure class="reveal">
+                <div class="media-frame"><img src="assets/img/xenoshift/studio-01.webp" width="1600" height="902" loading="lazy" alt="Сцена XenoShift в Roblox Studio, вид 1"></div>
+                <figcaption>XenoShift: сцена в редакторе</figcaption>
+            </figure>
+            <figure class="reveal">
+                <div class="media-frame"><img src="assets/img/xenoshift/studio-02.webp" width="1600" height="902" loading="lazy" alt="Сцена XenoShift в Roblox Studio, вид 2"></div>
+                <figcaption>XenoShift: рабочее окружение</figcaption>
+            </figure>
+        </div>
+        <div class="logo-row" style="margin-top:32px">
+            <figure class="reveal"><div class="logo-plate"><img src="assets/img/logoout/logo-wordmark.webp" width="843" height="334" loading="lazy" alt="LogoOut: горизонтальный логотип"></div><figcaption>Горизонтальный</figcaption></figure>
+            <figure class="reveal"><div class="logo-plate"><img src="assets/img/logoout/logo-stacked.webp" width="571" height="470" loading="lazy" alt="LogoOut: вертикальный логотип"></div><figcaption>Вертикальный</figcaption></figure>
+            <figure class="reveal"><div class="logo-plate"><img src="assets/img/logoout/logo-icon-text.webp" width="643" height="766" loading="lazy" alt="LogoOut: иконка с подписью"></div><figcaption>Иконка с подписью</figcaption></figure>
+            <figure class="reveal"><div class="logo-plate blue"><img src="assets/img/logoout/logo-icon.webp" width="643" height="643" loading="lazy" alt="LogoOut: иконка приложения"></div><figcaption>Иконка приложения</figcaption></figure>
+        </div>
+    </section>
+
+    <!-- Сотрудничество -->
+    <section id="cooperation" class="section section-alt">
+        <div class="inner">
+            <h2 class="section-title reveal">Сотрудничество</h2>
+            <p class="section-lead reveal">Открыты к партнёрствам. Типовые условия опубликованы заранее, детали каждого проекта фиксируем в отдельном соглашении.</p>
+            <div class="grid-3">
+                <div class="card coop-card reveal">
+                    <h3>Академическое</h3>
+                    <p>Превращение рабочих MVP в проектные курсы и зачётные единицы вместе с образовательными организациями.</p>
+                </div>
+                <div class="card coop-card reveal">
+                    <h3>Командное</h3>
+                    <p>Привлечение 3D-художников и QA-инженеров к разработке XenoShift и LogoOut.</p>
+                </div>
+                <div class="card coop-card reveal">
+                    <h3>Грантовое и клиническое</h3>
+                    <p>Заявки на R&amp;D-финансирование (УМНИК) и клиническая апробация с центрами для детей с РАС.</p>
+                </div>
+            </div>
+            <p class="coop-note reveal">Условия и порядок работы: <a href="public/terms.html">Условия сотрудничества</a> · Обработка данных: <a href="public/privacy.html">Политика конфиденциальности</a></p>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer id="contacts" class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <h4>Astrek Labs</h4>
+                <p>Лаборатория на стыке геометрии, физики и виртуальных миров.</p>
+                <p style="margin-top:12px">Email: <a href="mailto:weitos007@gmail.com">weitos007@gmail.com</a></p>
+            </div>
+            <div>
+                <h4>Разделы</h4>
+                <ul>
+                    <li><a href="#projects">Проекты</a></li>
+                    <li><a href="#founder">Основатель</a></li>
+                    <li><a href="#market">Рынок</a></li>
+                    <li><a href="public/pitch_deck.html">Презентация</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Документы</h4>
+                <ul>
+                    <li><a href="public/privacy.html">Политика конфиденциальности</a></li>
+                    <li><a href="public/terms.html">Условия сотрудничества</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Astrek Labs. Все права защищены.</span>
+            <span>weitos.github.io/astreklabs</span>
+        </div>
     </footer>
 
-    <script src="logic.js"></script>
+    <script src="src/logic.js" defer></script>
 </body>
 </html>
