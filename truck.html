@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Грузовик</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      overflow: hidden;
+      position: relative;
+      background-color: #87ceeb; /* Небо */
+    }
+
+    /* Солнце */
+    .sun {
+      position: absolute;
+      top: 40px;
+      left: 60px;
+      width: 80px;
+      height: 80px;
+      background-color: #ffdd00;
+      border-radius: 50%;
+      box-shadow: 0 0 25px #ffdd00;
+    }
+
+    /* Трава и дорога */
+    .grass {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 35%;
+      background-color: #55a630;
+    }
+
+    .road {
+      position: absolute;
+      bottom: 10%;
+      width: 100%;
+      height: 75px;
+      background-color: #495057;
+      border-top: 4px solid #adb5bd;
+      border-bottom: 4px solid #adb5bd;
+    }
+
+    /* Полоса на дороге */
+    .road::after {
+      content: '';
+      position: absolute;
+      top: 31px;
+      width: 100%;
+      border-top: 5px dashed #ffffff;
+    }
+
+    /* Домик */
+    .house {
+      position: absolute;
+      right: 40px;
+      bottom: 35%;
+      width: 110px;
+      height: 90px;
+      background-color: #f4a261;
+    }
+
+    .roof {
+      position: absolute;
+      top: -50px;
+      left: -10px;
+      border-left: 65px solid transparent;
+      border-right: 65px solid transparent;
+      border-bottom: 50px solid #e76f51;
+    }
+
+    .window {
+      position: absolute;
+      top: 25px;
+      left: 20px;
+      width: 30px;
+      height: 30px;
+      background-color: #fff3b0;
+      border: 2px solid #7f4f24;
+    }
+
+    .door {
+      position: absolute;
+      bottom: 0;
+      right: 18px;
+      width: 28px;
+      height: 50px;
+      background-color: #7f4f24;
+    }
+
+    /* Синий грузовик (ширина ровно 200px) */
+    .truck {
+      position: absolute;
+      bottom: calc(10% + 25px);
+      left: -200px;
+      width: 200px;
+      height: 95px;
+      z-index: 5;
+      animation: moveTruck 3s ease-out forwards;
+    }
+
+    /* Кузов */
+    .body-box {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 135px;
+      height: 75px;
+      background-color: #1d4ed8;
+      border-radius: 5px 5px 0 0;
+    }
+
+    /* Кабина */
+    .cabin {
+      position: absolute;
+      bottom: 20px;
+      right: 0;
+      width: 62px;
+      height: 60px;
+      background-color: #2563eb;
+      border-radius: 0 15px 4px 0;
+    }
+
+    /* Стекло в кабине */
+    .cabin::before {
+      content: '';
+      position: absolute;
+      top: 10px;
+      right: 8px;
+      width: 32px;
+      height: 24px;
+      background-color: #bae6fd;
+      border-radius: 2px 10px 2px 2px;
+    }
+
+    /* Фара */
+    .cabin::after {
+      content: '';
+      position: absolute;
+      bottom: 8px;
+      right: 0;
+      width: 6px;
+      height: 10px;
+      background-color: #fde047;
+    }
+
+    /* Колеса */
+    .wheel {
+      position: absolute;
+      bottom: 0;
+      width: 34px;
+      height: 34px;
+      background-color: #1f2937;
+      border: 6px solid #111827;
+      border-radius: 50%;
+    }
+
+    .wheel-back {
+      left: 25px;
+    }
+
+    .wheel-front {
+      right: 18px;
+    }
+
+    /* Движение слева направо */
+    @keyframes moveTruck {
+      from {
+        left: -200px;
+      }
+      to {
+        left: calc(100vw - 250px);
+      }
+    }
+
+    /* Адаптация для телефона */
+    @media (max-width: 600px) {
+      .sun {
+        width: 55px;
+        height: 55px;
+        top: 25px;
+        left: 25px;
+      }
+
+      .house {
+        right: 15px;
+        transform: scale(0.8);
+        transform-origin: bottom right;
+      }
+
+      .truck {
+        animation-duration: 2s;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sun"></div>
+  <div class="grass"></div>
+  <div class="road"></div>
+
+  <div class="house">
+    <div class="roof"></div>
+    <div class="window"></div>
+    <div class="door"></div>
+  </div>
+
+  <div class="truck">
+    <div class="body-box"></div>
+    <div class="cabin"></div>
+    <div class="wheel wheel-back"></div>
+    <div class="wheel wheel-front"></div>
+  </div>
+
+</body>
+</html>
